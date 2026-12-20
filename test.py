@@ -1,2 +1,2 @@
 print("This is CI CD pipeline")
-print("This is the change I've made")
+print("This is the change I made")
