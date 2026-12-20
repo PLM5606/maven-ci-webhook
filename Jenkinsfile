@@ -14,8 +14,10 @@ pipeline{
             }
         }
         stage('Code Stability Check'){
-            echo 'Checking code stability'
+            steps{
+                echo 'Checking code stability'
             bat 'echo "CI/CD Pipeline running successfully"'
+            }
         }
     }
 }
