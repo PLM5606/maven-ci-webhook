@@ -10,7 +10,7 @@ pipeline{
         stage('Build and Execute'){
             steps{
                 echo 'Building & Executing'
-                bat 'python test.py'
+                bat 'python "C:\Users\lucky\AppData\Local\Programs\Python\Python313\python.exe" test.py'
             }
         }
         stage('Code Stability Check'){
