@@ -20,12 +20,12 @@ pipeline{
             }
         }
     }
-}
-post{
+    post{
     success{
         echo 'SUCCESS!CI/CD Pipeline Successful'
     }
     failure{
         echo 'FAILURE!CI Pipeline failed Check build logs'
     }
+}
 }
